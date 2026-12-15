@@ -3830,9 +3830,9 @@
         "setup_id": "SELL:20261215T1315:3693.60"
       },
       "risk": 2.6348277307042736,
-      "outcome": "PENDING",
-      "gross_r": null,
-      "net_r": null,
+      "outcome": "WIN",
+      "gross_r": 2.0,
+      "net_r": 1.810234272938082,
       "horizon_bars": 12,
       "cost_price": 0.5,
       "entry_latency_seconds": 57.281677,
@@ -3845,7 +3845,8 @@
         "forecast": "0.2%",
         "previous": "0.3%"
       },
-      "coverage": "missing/noncontiguous bars; pending"
+      "coverage": "1/12 closed M5 bars",
+      "closed_at": "2026-12-15T13:55:00+00:00"
     }
   },
   "decisions": [
@@ -228354,9 +228355,22 @@
         "m15": "2026-12-15T13:45:00+00:00",
         "m5": "2026-12-15T13:50:00+00:00"
       }
+    },
+    {
+      "time": "2026-12-15T13:55:57.096998+00:00",
+      "bar_close": "2026-12-15T13:55:00+00:00",
+      "reason": "idle",
+      "news_mode": "aggressive",
+      "source": "cache",
+      "source_sha": "93be0974b187f15607e3b90594e27ca222e86060",
+      "last_closed": {
+        "h1": "2026-12-15T13:00:00+00:00",
+        "m15": "2026-12-15T13:45:00+00:00",
+        "m5": "2026-12-15T13:55:00+00:00"
+      }
     }
   ],
-  "last_bar": "2026-12-15T13:50:00+00:00",
+  "last_bar": "2026-12-15T13:55:00+00:00",
   "last_source": "cache",
   "reason": "idle"
 }
