@@ -4002,15 +4002,16 @@
         "setup_id": "SELL:20261218T1315:3646.15"
       },
       "risk": 3.9162379485333076,
-      "outcome": "PENDING",
-      "gross_r": null,
-      "net_r": null,
+      "outcome": "WIN",
+      "gross_r": 2.0,
+      "net_r": 1.8723264503916934,
       "horizon_bars": 12,
       "cost_price": 0.5,
       "entry_latency_seconds": 68.753675,
       "news_mode": "none",
       "news_event": null,
-      "coverage": "1/12 closed M5 bars"
+      "coverage": "2/12 closed M5 bars",
+      "closed_at": "2026-12-18T14:05:00+00:00"
     }
   },
   "decisions": [
@@ -239294,9 +239295,22 @@
         "m15": "2026-12-18T14:00:00+00:00",
         "m5": "2026-12-18T14:00:00+00:00"
       }
+    },
+    {
+      "time": "2026-12-18T14:06:08.726477+00:00",
+      "bar_close": "2026-12-18T14:05:00+00:00",
+      "reason": "idle",
+      "news_mode": "none",
+      "source": "cache",
+      "source_sha": "93be0974b187f15607e3b90594e27ca222e86060",
+      "last_closed": {
+        "h1": "2026-12-18T14:00:00+00:00",
+        "m15": "2026-12-18T14:00:00+00:00",
+        "m5": "2026-12-18T14:05:00+00:00"
+      }
     }
   ],
-  "last_bar": "2026-12-18T14:00:00+00:00",
+  "last_bar": "2026-12-18T14:05:00+00:00",
   "last_source": "cache",
   "reason": "idle"
 }
