@@ -23662,3 +23662,4 @@ time,source_sha,source,final_reason,live_reason,live_ok,h1_veto,other_blockers,p
   yfinance: sumber berganti twelvedata → yfinance di tengah evaluasi (spot XAU/USD vs futures GC=F). Level harga tidak sebanding.",False,,,,,,,,not evaluated
 2026-12-19T22:10:58.077893+00:00,93be0974b187f15607e3b90594e27ca222e86060,,DATA,candle M5 terakhir terlalu lama: 1456 menit,False,,,,,,,,not evaluated
 2026-12-19T22:15:59.832062+00:00,93be0974b187f15607e3b90594e27ca222e86060,,DATA,candle M5 terakhir terlalu lama: 1461 menit,False,,,,,,,,not evaluated
+2026-12-19T22:20:57.534131+00:00,93be0974b187f15607e3b90594e27ca222e86060,,DATA,candle M5 terakhir terlalu lama: 1466 menit,False,,,,,,,,not evaluated
