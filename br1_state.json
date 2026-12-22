@@ -3,17 +3,16 @@
   "variant": "BR1",
   "activation_utc": "2026-09-07T14:24:22.001828+00:00",
   "activation_sha": "a656a684e8e462eca7fcb23a9a3669875f1067d1",
-  "pending": {
-    "direction": -1,
-    "level": 3585.38058,
-    "created": "2026-12-22T12:40:00+00:00",
-    "origin_m15": "20261222T1215",
-    "setup_id": "SELL:20261222T1215:3585.38"
-  },
+  "pending": null,
   "native_state": {
     "last": {
       "direction": "SELL",
-      "time": "2026-12-22T09:46:25.562366+00:00"
+      "time": "2026-12-22T12:46:09.708572+00:00"
+    },
+    "active_setup": {
+      "id": "SELL:20261222T1215:3585.38",
+      "direction": "SELL",
+      "level": 3585.38058
     }
   },
   "candidates": {
@@ -4112,6 +4111,37 @@
       "news_event": null,
       "coverage": "7/12 closed M5 bars",
       "closed_at": "2026-12-22T10:25:00+00:00"
+    },
+    "BR1:2026-12-22T12:45:00+00:00:SELL": {
+      "id": "BR1:2026-12-22T12:45:00+00:00:SELL",
+      "time": "2026-12-22T12:46:09.708572+00:00",
+      "bar_close": "2026-12-22T12:45:00+00:00",
+      "source": "cache",
+      "source_sha": "93be0974b187f15607e3b90594e27ca222e86060",
+      "direction": "SELL",
+      "grade": "B",
+      "score": 2,
+      "entry": 3583.03726,
+      "sl": 3585.5835495667884,
+      "tp1": 3577.9446808664234,
+      "rr1": 2.0,
+      "setup_id": "SELL:20261222T1215:3585.38",
+      "origin": {
+        "direction": -1,
+        "level": 3585.38058,
+        "created": "2026-12-22T12:40:00+00:00",
+        "origin_m15": "20261222T1215",
+        "setup_id": "SELL:20261222T1215:3585.38"
+      },
+      "risk": 2.546289566788346,
+      "outcome": "PENDING",
+      "gross_r": null,
+      "net_r": null,
+      "horizon_bars": 12,
+      "cost_price": 0.5,
+      "entry_latency_seconds": 69.708572,
+      "news_mode": "none",
+      "news_event": null
     }
   },
   "decisions": [
@@ -249718,9 +249748,22 @@
         "m15": "2026-12-22T12:30:00+00:00",
         "m5": "2026-12-22T12:40:00+00:00"
       }
+    },
+    {
+      "time": "2026-12-22T12:46:09.708572+00:00",
+      "bar_close": "2026-12-22T12:45:00+00:00",
+      "reason": "accepted",
+      "news_mode": "none",
+      "source": "cache",
+      "source_sha": "93be0974b187f15607e3b90594e27ca222e86060",
+      "last_closed": {
+        "h1": "2026-12-22T12:00:00+00:00",
+        "m15": "2026-12-22T12:45:00+00:00",
+        "m5": "2026-12-22T12:45:00+00:00"
+      }
     }
   ],
-  "last_bar": "2026-12-22T12:40:00+00:00",
+  "last_bar": "2026-12-22T12:45:00+00:00",
   "last_source": "cache",
-  "reason": "armed"
+  "reason": "accepted"
 }
