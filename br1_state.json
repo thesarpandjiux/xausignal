@@ -4233,15 +4233,16 @@
         "setup_id": "BUY:20261223T1700:3603.16"
       },
       "risk": 3.294365273150561,
-      "outcome": "PENDING",
-      "gross_r": null,
-      "net_r": null,
+      "outcome": "TIMEOUT",
+      "gross_r": -0.7426438166828322,
+      "net_r": -0.894418121759156,
       "horizon_bars": 12,
       "cost_price": 0.5,
       "entry_latency_seconds": 83.47149,
       "news_mode": "none",
       "news_event": null,
-      "coverage": "11/12 closed M5 bars"
+      "coverage": "12/12 closed M5 bars",
+      "closed_at": "2026-12-23T18:35:00+00:00"
     }
   },
   "decisions": [
@@ -254348,9 +254349,22 @@
         "m15": "2026-12-23T18:30:00+00:00",
         "m5": "2026-12-23T18:30:00+00:00"
       }
+    },
+    {
+      "time": "2026-12-23T18:36:08.436278+00:00",
+      "bar_close": "2026-12-23T18:35:00+00:00",
+      "reason": "idle",
+      "news_mode": "none",
+      "source": "cache",
+      "source_sha": "93be0974b187f15607e3b90594e27ca222e86060",
+      "last_closed": {
+        "h1": "2026-12-23T18:00:00+00:00",
+        "m15": "2026-12-23T18:30:00+00:00",
+        "m5": "2026-12-23T18:35:00+00:00"
+      }
     }
   ],
-  "last_bar": "2026-12-23T18:30:00+00:00",
+  "last_bar": "2026-12-23T18:35:00+00:00",
   "last_source": "cache",
   "reason": "idle"
 }
