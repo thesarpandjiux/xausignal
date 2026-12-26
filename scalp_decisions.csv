@@ -25639,3 +25639,4 @@ time,source_sha,source,final_reason,live_reason,live_ok,h1_veto,other_blockers,p
 2026-12-26T18:21:12.643258+00:00,93be0974b187f15607e3b90594e27ca222e86060,,DATA,candle M5 terakhir terlalu lama: 2906 menit,False,,,,,,,,not evaluated
 2026-12-26T18:26:24.795869+00:00,93be0974b187f15607e3b90594e27ca222e86060,,DATA,candle M5 terakhir terlalu lama: 2911 menit,False,,,,,,,,not evaluated
 2026-12-26T18:31:05.806850+00:00,93be0974b187f15607e3b90594e27ca222e86060,,DATA,candle M5 terakhir terlalu lama: 2916 menit,False,,,,,,,,not evaluated
+2026-12-26T18:36:10.633730+00:00,93be0974b187f15607e3b90594e27ca222e86060,,DATA,candle M5 terakhir terlalu lama: 2921 menit,False,,,,,,,,not evaluated
