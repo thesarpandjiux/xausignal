@@ -3,7 +3,13 @@
   "variant": "BR1",
   "activation_utc": "2026-09-07T14:24:22.001828+00:00",
   "activation_sha": "a656a684e8e462eca7fcb23a9a3669875f1067d1",
-  "pending": null,
+  "pending": {
+    "direction": -1,
+    "level": 3549.52982,
+    "created": "2026-12-30T09:50:00+00:00",
+    "origin_m15": "20261230T0930",
+    "setup_id": "SELL:20261230T0930:3549.53"
+  },
   "native_state": {
     "last": {
       "direction": "SELL",
@@ -273488,9 +273494,22 @@
         "m15": "2026-12-30T09:45:00+00:00",
         "m5": "2026-12-30T09:45:00+00:00"
       }
+    },
+    {
+      "time": "2026-12-30T09:50:31.048839+00:00",
+      "bar_close": "2026-12-30T09:50:00+00:00",
+      "reason": "armed",
+      "news_mode": "none",
+      "source": "cache",
+      "source_sha": "93be0974b187f15607e3b90594e27ca222e86060",
+      "last_closed": {
+        "h1": "2026-12-30T09:00:00+00:00",
+        "m15": "2026-12-30T09:45:00+00:00",
+        "m5": "2026-12-30T09:50:00+00:00"
+      }
     }
   ],
-  "last_bar": "2026-12-30T09:45:00+00:00",
+  "last_bar": "2026-12-30T09:50:00+00:00",
   "last_source": "cache",
-  "reason": "idle"
+  "reason": "armed"
 }
