@@ -27362,3 +27362,4 @@ time,source_sha,source,final_reason,live_reason,live_ok,h1_veto,other_blockers,p
 2027-01-01T16:50:46.058819+00:00,93be0974b187f15607e3b90594e27ca222e86060,,DATA,candle M5 terakhir terlalu lama: 1136 menit,False,,,,,,,,not evaluated
 2027-01-01T16:55:29.797738+00:00,93be0974b187f15607e3b90594e27ca222e86060,,DATA,candle M5 terakhir terlalu lama: 1140 menit,False,,,,,,,,not evaluated
 2027-01-01T17:00:30.132872+00:00,93be0974b187f15607e3b90594e27ca222e86060,,DATA,candle M5 terakhir terlalu lama: 1146 menit,False,,,,,,,,not evaluated
+2027-01-01T17:05:27.612830+00:00,93be0974b187f15607e3b90594e27ca222e86060,,DATA,candle M5 terakhir terlalu lama: 1150 menit,False,,,,,,,,not evaluated
